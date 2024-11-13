@@ -1,0 +1,1 @@
+This article is to configure dynamic DNS and IPsec VPN with FortiGate Firewall
